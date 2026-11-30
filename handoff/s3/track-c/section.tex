@@ -1,0 +1,48 @@
+% Related-work section for the course "AI Agents in Practice" (CWI, 2026).
+% The text is invented for this exercise. The papers in refs.bib are real.
+% Compile (optional): pdflatex section && bibtex section && pdflatex section && pdflatex section
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+
+\begin{document}
+
+\section{Related work}
+
+\paragraph{Hallucination.}
+Large language models often produce fluent text that no source supports.
+Ji et al.~\cite{survey-hallucination} survey this problem, called
+hallucination, in tasks such as summarisation, dialogue, question answering,
+data-to-text generation and machine translation. They review both the
+metrics that measure it and the methods that reduce it.
+
+\paragraph{Retrieval.}
+A common response is to let the model read relevant documents before it
+writes. Retrieval-augmented generation (RAG)~\cite{rag} combines a
+pre-trained sequence-to-sequence model with a dense vector index of
+Wikipedia, which a neural retriever searches. Because the model copies its
+facts from the retrieved passages, retrieval augmentation eliminates
+hallucination on knowledge-intensive tasks~\cite{rag}. Self-RAG~\cite{self-rag}
+goes further. The model decides when to retrieve, and it critiques both the
+retrieved passages and its own output with special reflection tokens.
+Retrieval also brings a new difficulty. When the relevant passage sits in the
+middle of a long input, rather than near its start or end, models often fail
+to use it~\cite{self-rag}.
+
+\paragraph{Measuring factuality and citations.}
+FActScore~\cite{factscore} breaks a long generation into atomic facts and
+reports the percentage of facts that a reliable knowledge source supports.
+On biographies of people, ChatGPT reached a FActScore of only 58\%.
+ALCE~\cite{alce} is a benchmark for text generation with citations. It
+measures fluency, correctness and citation quality with automatic metrics.
+On the ELI5 dataset, even the best models it tested lack complete citation
+support 50\% of the time.
+
+\paragraph{Our work.}
+These benchmarks score systems on fixed datasets. We instead check a single
+document. For each citation, we ask whether the cited paper exists and
+whether it supports the sentence it is attached to.
+
+\bibliographystyle{plain}
+\bibliography{refs}
+
+\end{document}
