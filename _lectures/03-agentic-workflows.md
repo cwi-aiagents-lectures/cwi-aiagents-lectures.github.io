@@ -14,7 +14,7 @@ topics:
   - Verification
   - Research workflows
   - Academic integrity
-interactive: A larger workflow on a research, technical or writing track, with every result verified.
+interactive: A larger workflow on a research, technical or writing track, with a progress file, a fresh verifier and your own final check.
 readings:
   core:
     - authors: Liu et al.
@@ -72,39 +72,42 @@ After this session you can:
 
 ## What we will cover
 
-- **Your experiences.** A few participants share what happened in their own
-  work since Session 2.
-- **Decomposition.** Plan, execute, verify. Common workflow patterns: chaining,
-  routing, parallel work, an orchestrator with workers, and an evaluator that
-  checks an optimiser. Single agent versus multiple agents, subagents, and
-  parallel sessions. What you keep for yourself.
-- **Long interactions.** Your context budget, and why quality drops in long
-  sessions. Compaction, progress and handoff files, and resuming work across
-  days.
-- **Verification and failure modes.** Invented citations, tests edited to
-  pass, silent changes of scope, "done" when it is not done, and agreeing with
-  you when you are wrong. Strategies: write tests and checks first, use an
-  independent verifier session, read trajectories and diffs, and make results
-  reproducible. *Demos versus evidence:* build a small personal evaluation of
-  five tasks from your own work. Measured productivity can differ from how
-  productive people feel ([Becker et al., 2025](https://arxiv.org/abs/2507.09089)).
-- **Agents in research.** Literature search and deep-research agents, entering
-  a new area, organising and comparing papers, checking claims and references,
-  and support for writing. Integrity: disclosure, authorship, venue and funder
-  policies, and peer-review confidentiality.
-- **Agents in technical work.** Coding, debugging, data analysis, and
-  automating pipelines.
+- **Your stories.** Two or three participants share what they asked an agent
+  since Session 2, what happened, and what they checked.
+- **Decomposition.** Split big work until each piece has a check, with one
+  related-work section as the running example. Five workflow shapes, a chain,
+  a router, splitting or voting, a lead with workers, and a writer with a
+  critic. When many agents pay off, and what they cost in tokens. Many
+  readers, one writer. What subagents are for now, parallel sessions in git
+  worktrees, and what you keep for yourself.
+- **Long interactions.** A million-token window rarely runs out, and you still
+  pay for all of it. Why more text makes the same question harder. Compaction,
+  and when to compact, clear, or hand off. A progress file for research work,
+  and picking the work up the next day.
+- **Verification and failure modes.** Invented references, tests edited to
+  pass, quiet changes of scope, "done" when it is not done, and agreeing when
+  you push back. Checking the work in a fresh session, reading the diff, and
+  rerunning results from a script. Developers who felt faster and were slower
+  ([Becker et al., 2025](https://arxiv.org/abs/2507.09089)), and a five-task
+  personal evaluation built from your own work.
+- **Agents in research, and integrity.** Deep-research tools and what they get
+  wrong. Checking every reference twice, for whether it exists and whether it
+  says what you cite it for.
+  Writing support, disclosure rules of venues and funders, and why peer review
+  stays out of chatbots. Scripts you can rerun for technical work, and a
+  checklist before you submit.
 
 ## Interactive component
 
-A larger hands-on workflow. Choose one track.
+A larger hands-on workflow. Your agent reads a course handoff file and asks
+you to pick a track. It splits the task into steps that each have a check,
+keeps a `PROGRESS.md`, and then starts a fresh verifier that sees only the
+files. You finish by checking two of the items it lists for you.
 
-- **Research track.** Write a mini literature review on a given narrow topic
-  and build a comparison table. Verify every citation: does it exist, and does
-  it say what is claimed? List what needed fixing.
-- **Technical track.** Start from a messy analysis script and dataset. Add
-  checks and tests, refactor, and reproduce a figure. A separate verifier
-  session reviews the diff.
-- **Writing track.** Start from a section of a LaTeX paper. Revise it with the
-  agent under explicit constraints, then verify every citation and every
-  changed claim. Finish with a short disclosure note on how the agent was used.
+- **Research track.** A mini review of four or five papers on a narrow topic,
+  with a comparison table. Every citation is checked.
+- **Technical track.** A messy analysis script and a small dataset. Add tests,
+  fix the script, and reproduce a table from a report exactly.
+- **Writing track.** A one-page related-work section in LaTeX. Revise it under
+  constraints, check every citation and every changed claim, and write a short
+  disclosure note.
