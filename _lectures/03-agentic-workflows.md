@@ -224,7 +224,8 @@ and the harness is the part you control today.
 
 ## Before Session 4
 
-Session 4 is on 12 January 2027 in room L017.
+Session 4 is on 12 January 2027 in room L017: a keynote by Steven Pemberton,
+followed by a panel with Steven Pemberton, Sander Bohte and Marten van Dijk.
 
 - Build your five-task personal evaluation and run it once.
 - Run one larger task from your own work with a `PROGRESS.md` and a check in

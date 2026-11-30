@@ -46,11 +46,3 @@ subscription:
   graduate course on building and training agents.
 - [Tiktokenizer](https://tiktokenizer.vercel.app/), to see how text is split
   into tokens.
-
-## GPU compute
-
-In the final session we share our experience applying for compute. The
-official starting points are:
-
-- [SURF Snellius](https://www.surf.nl/en/services/compute/snellius-the-national-supercomputer), the Dutch national supercomputer
-- [EuroHPC Joint Undertaking access calls](https://www.eurohpc-ju.europa.eu/supercomputers/supercomputers-access-calls_en)
