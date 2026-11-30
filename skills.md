@@ -20,9 +20,10 @@ link and ask it to follow the file.
   computer.
 - [Literature-review skill](/handoff/lit-review-skill.md), short link
   `bilgehan.io/lit.md`. Your agent makes a `lit-review` skill with you.
-- [Larger workflow, Session 3](/handoff/s3-workflow.md). Choose a track:
-  research, technical or writing. Your agent splits the task into steps,
-  keeps a progress file, and has a separate verifier check the work.
+- [Larger workflow](/handoff/s3-workflow.md), for practice after Session 3.
+  Choose a track: research, technical or writing. Your agent splits the task
+  into steps, keeps a progress file, and has a separate verifier check the
+  work.
 
 What the literature-review handoff does:
 

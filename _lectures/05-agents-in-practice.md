@@ -1,5 +1,5 @@
 ---
-number: 5
+number: 4
 title: "Agents in Practice: Experiences, Projects, and Lessons Learned"
 subtitle: What you built, what worked, what failed, and what we learned along the way.
 date: 2027-01-12 10:30:00 +0100
@@ -62,4 +62,7 @@ experience with SURF and EuroHPC compute applications, and open discussion.
 You do not need a polished project. Something you tried that failed in an
 interesting way is just as useful to the group as something that worked. If
 you would like to show something, a few minutes and a couple of screenshots or
-a live demo is plenty. Your agent journal is a good place to start.
+a live demo is plenty. Your agent journal is a good place to start. If you
+built your five-task personal evaluation after
+[Session 3]({{ '/lectures/03-agentic-workflows/' | relative_url }}), bring
+what it showed.

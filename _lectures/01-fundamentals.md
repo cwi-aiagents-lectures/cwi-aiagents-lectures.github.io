@@ -90,7 +90,7 @@ After this session you can:
   harness, the better the same model performs. A map of agent capabilities. You
   are a harness engineer: we cannot retrain the model, but we set up the task,
   the files, the tools and the permissions. How models are trained is the
-  topic of Session 4.
+  topic of Session 3.
 - **Mental models.** The context window is the agent's entire world. It has no
   memory between sessions unless something is written to a file. It sees only
   what a tool call brought in, not your screen. Quality drops in long contexts,
