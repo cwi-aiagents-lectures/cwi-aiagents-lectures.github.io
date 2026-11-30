@@ -24,7 +24,7 @@ A co-author drafted the related-work section of a short paper, in `section.tex`,
 
 - `section-revised.tex` and `refs-revised.bib`. Keep the originals unchanged.
 - `CHANGES.md`. A table with one row per change: the old text, the new text, the reason, and the source you checked (with its link).
-- `DISCLOSURE.md`. A disclosure note of two or three sentences that the author could adapt for the paper. It says which tool was used, for what, and that the author checked the result. Add one line reminding the author to check the venue's own policy on AI use.
+- `DISCLOSURE.md`. A DRAFT disclosure note of two or three sentences that the author could adapt for the paper. It says which tool was used and for what. It must not claim that the author has already checked the result. End it with a line for the author to fill in after checking, for example "[Author: confirm after checking every change and citation.]". Below the note, add one line reminding the author to check the venue's own policy on AI use.
 
 ## Useful lookups (free, no key needed)
 
@@ -42,5 +42,5 @@ The verifier reads only the files, never the writer's notes. For each item, answ
 2. For every sentence in `section-revised.tex` that carries a citation, does the cited paper support the sentence? Check against the abstract at least, fetched live.
 3. For every row in `CHANGES.md`, was the change needed, and is the new text correct? Was a correct claim of the author changed or dropped?
 4. Compare `section.tex` with `section-revised.tex` (`diff -u`). Is every change listed in `CHANGES.md`? Is the word count within 10%?
-5. Does `DISCLOSURE.md` describe what was done, in two or three sentences, without overclaiming?
+5. Is `DISCLOSURE.md` a draft of two or three sentences that describes what was done, without overclaiming, and without claiming that the author already checked the result?
 6. Anything else that looks wrong, risky or unexplained.

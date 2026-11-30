@@ -21,7 +21,7 @@ At the end the user sees the result, what the verifier found, and what they must
 - **Never invent a paper, an author, a year, a DOI or an arXiv ID.** Every reference must come from a live lookup in this session. If you cannot confirm one, write "could not verify". Do not guess.
 - Never change a check, a test or a target so that the work passes. Fix the work instead.
 - Ask one question at a time. Wait for the answer before the next question.
-- If no person can answer your questions (for example in a scripted run), use the suggested defaults and say that you did.
+- If nobody can answer, use the defaults, say so in one line, and skip the Step 1/2 messages. The defaults are track A, the default topic, and starting without asking.
 
 ## Step 1. Say what you will do
 
@@ -41,7 +41,7 @@ Ask the user which track they want. Show the three options, one line each:
 - **B. Technical.** A messy analysis script and a small dataset. Add tests, fix the script, and reproduce a table from a report exactly.
 - **C. Writing.** A one-page related-work section in LaTeX. Revise it under constraints, check every citation and every changed claim, and write a disclosure note.
 
-If the user is unsure, suggest A. In a scripted run with nobody to answer, use A.
+If the user is unsure, suggest A.
 
 For track A, also ask for the topic. The default is "LLMs for formal theorem proving in Lean". Then ask whether they made the `lit-review` skill in Session 2. If they did, and it is available to you, use it for the search, and still follow the rules in `task.md`.
 
@@ -93,7 +93,7 @@ Write `s3-workflow/PROGRESS.md` with these four parts:
 <nothing yet>
 ```
 
-Keep the steps small. Five to eight steps is enough. Every step names its check. Show the user the steps in a short list and ask "Shall I start?" In a scripted run, start.
+Keep the steps small. Five to eight steps is enough. Every step names its check. Show the user the steps in a short list and ask "Shall I start?"
 
 ## Step 5. Execute
 
@@ -103,7 +103,7 @@ If a step turns out bigger than planned, split it in `PROGRESS.md` before you go
 
 ## Step 6. Verify with a separate verifier
 
-The verifier must not see your reasoning, your notes or this conversation. It sees only the files and the checklist.
+The verifier must not see your reasoning, your notes or this conversation. It sees only the files and the checklist. Raw files you saved along the way (for example a `lookups/` folder) count as notes, unless `task.md` says otherwise.
 
 1. Write `s3-workflow/VERIFY.md`:
 
@@ -112,7 +112,8 @@ The verifier must not see your reasoning, your notes or this conversation. It se
 
    You are a verifier. Check the work in this folder. You did not do it.
    Do not trust any claim in it. Do your own lookups and run the commands yourself.
-   Do not read PROGRESS.md, sources.md or any notes. Do not edit any file except VERIFIER-REPORT.md.
+   Do not read PROGRESS.md, sources.md, lookups/ or any other notes, unless task.md says otherwise. Do not edit any file except VERIFIER-REPORT.md.
+   Do not write outside this folder. Do not compile, install or run anything that writes elsewhere.
 
    Files to check: <list>
    Task: task.md, section "What to produce" or "What done looks like".
@@ -125,9 +126,11 @@ The verifier must not see your reasoning, your notes or this conversation. It se
 2. Start the verifier.
    - **If you can start a subagent** (Claude Code can), start a fresh general-purpose subagent, not a copy of this conversation. Give it only this prompt: "Read s3-workflow/VERIFY.md and follow it." Tell it the folder's full path.
    - **If you cannot**, ask the user to open a new session of their agent in the same directory and type: "Read s3-workflow/VERIFY.md and follow it." Wait until they say it is done.
-   - **If you cannot, and nobody can answer** (a scripted run), start a fresh session from the command line in the same directory, for example `claude -p "Read s3-workflow/VERIFY.md and follow it."` for Claude Code or `codex exec "Read s3-workflow/VERIFY.md and follow it."` for Codex.
+   - **If you cannot, and nobody can answer**, start a fresh session from the command line in the same directory, for example `claude -p "Read s3-workflow/VERIFY.md and follow it."` for Claude Code or `codex exec "Read s3-workflow/VERIFY.md and follow it."` for Codex.
 
-3. Read `VERIFIER-REPORT.md`. For each PROBLEM, decide: is it right? If it is, fix it. If you think the verifier is wrong, say why, with evidence. Re-check only the fixed items yourself, and record each one in `PROGRESS.md` under How verified.
+3. Read `VERIFIER-REPORT.md`. For each PROBLEM, decide: is it right? If it is, fix it. If you think the verifier is wrong, say why, with evidence.
+
+4. Do not run the verifier again in full after your fixes. Re-check only the fixed items yourself, record each one in `PROGRESS.md` under How verified, and tell the user that the fixes were checked by you, not by the verifier.
 
 ## Step 7. Show the user
 

@@ -37,7 +37,7 @@ Mean water temperature per site, in degrees Celsius. `n` is the number of valid 
 
 - `python3 analysis.py` runs from any folder and prints Table 2 exactly as above.
 - Every fix is justified by the data dictionary or by the data itself. A fix that only makes the numbers match is not a fix.
-- The script has small tests with Python's built-in `unittest` (no installs), in `test_analysis.py`. `python3 -m unittest -v` passes.
+- The script has small tests with Python's built-in `unittest` (no installs), in `test_analysis.py`. Run from inside the folder, `python3 -m unittest -v` passes.
 - The script checks its input and stops with a clear message on a value it does not understand, for example an unknown unit.
 - The original script is kept as `analysis_original.py`, so the change can be read with `diff -u analysis_original.py analysis.py`.
 
@@ -45,7 +45,7 @@ Mean water temperature per site, in degrees Celsius. `n` is the number of valid 
 
 The verifier reads only the files, never the writer's notes. For each item, answer OK, PROBLEM (say what) or COULD NOT CHECK.
 
-1. Run `python3 -m unittest -v` and `python3 analysis.py` yourself, from inside the folder and from its parent folder. Do the results match Table 2 exactly?
+1. Inside the folder, run `python3 -m unittest -v` and `python3 analysis.py` yourself. From the parent folder, run `python3 -m unittest discover -s s3-workflow -v` and `python3 s3-workflow/analysis.py`. Do the tests pass, and do both runs print Table 2 exactly?
 2. Read `diff -u analysis_original.py analysis.py`. For every change, which line of the data dictionary or which rows of `data.csv` justify it? Flag any change with no such reason.
 3. Are any of the target numbers typed into the script or the tests as constants that the script prints? Flag it.
 4. Do the tests test the real cleaning rules (one row per sample, missing-value code, unit), each with a small input where the right answer is known by hand? Or do they only check that the output equals Table 2?
