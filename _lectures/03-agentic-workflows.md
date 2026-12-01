@@ -224,10 +224,10 @@ and the harness is the part you control today.
 
 ## Before Session 4
 
-Session 4 is on 12 January 2027 in room L017: a keynote by Steven Pemberton,
-followed by a panel with Steven Pemberton, Sander Bohte and Marten van Dijk.
+Session 4 is on 12 January 2027: a keynote by Steven Pemberton, followed by an
+open discussion.
 
-- Build your five-task personal evaluation and run it once.
-- Run one larger task from your own work with a `PROGRESS.md` and a check in
-  a fresh session. Note what the check caught, and what only you caught. The
-  [larger-workflow handoff](/handoff/s3-workflow.md) is one way to start.
+- Try one larger task from your own work, with subagents for the searches and
+  a fresh review at the end.
+- Check every reference in it twice: does it exist, and does it say that?
+  The [larger-workflow handoff](/handoff/s3-workflow.md) is one way to start.
