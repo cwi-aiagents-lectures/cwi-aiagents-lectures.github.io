@@ -2,7 +2,7 @@
 number: 4
 title: "Keynote and Discussion: Agents in Practice"
 subtitle: A keynote by Steven Pemberton, followed by an open discussion on how researchers use AI agents.
-date: 2027-01-12 10:30:00 +0100
+date: 2027-01-26 10:30:00 +0100
 room: L017
 track: Interactive
 description: >-

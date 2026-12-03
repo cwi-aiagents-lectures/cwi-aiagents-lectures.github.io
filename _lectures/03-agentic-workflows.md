@@ -224,7 +224,7 @@ and the harness is the part you control today.
 
 ## Before Session 4
 
-Session 4 is on 12 January 2027: a keynote by Steven Pemberton, followed by an
+Session 4 is on 26 January 2027: a keynote by Steven Pemberton, followed by an
 open discussion.
 
 - Try one larger task from your own work, with subagents for the searches and
