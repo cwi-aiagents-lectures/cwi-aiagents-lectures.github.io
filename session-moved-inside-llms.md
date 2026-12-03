@@ -12,5 +12,5 @@ security problems for agents, is now Part 2 of
 [Session 3]({{ '/lectures/03-agentic-workflows/' | relative_url }}) on
 Tuesday 1 December 2026, 10:30–12:30, in the Euler room.
 
-The final session is now Session 4, on Tuesday 26 January 2027 in room L017.
+The final session is now Session 4, on Tuesday 26 January 2027 in the Euler room.
 See the [schedule]({{ '/#schedule' | relative_url }}).

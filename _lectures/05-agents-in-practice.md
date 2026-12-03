@@ -3,7 +3,7 @@ number: 4
 title: "Keynote and Discussion: Agents in Practice"
 subtitle: A keynote by Steven Pemberton, followed by an open discussion on how researchers use AI agents.
 date: 2027-01-26 10:30:00 +0100
-room: L017
+room: Euler room
 track: Interactive
 description: >-
   The final session. Steven Pemberton gives a keynote, "Vibe coding: English as
